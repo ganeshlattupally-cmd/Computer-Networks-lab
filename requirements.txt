@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# The experiments use Python's built-in socket, os, and struct modules.
